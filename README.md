@@ -86,18 +86,9 @@ O **Canivete Suíço Network Toolkit** centraliza múltiplos utilitários essenc
 </table>
 
 ---
-
-## 🏗️ System Architecture
-
-O projeto utiliza a convenção moderna `src-layout`, separando rigorosamente a lógica de negócio da camada de interface, o que garante escalabilidade e facilita a criação de testes unitários.
-
 ## 🏗️ System Architecture # Release Notes – v0.5.0
 
-
-
 The project follows the modern `src-layout` convention, cleanly separating production code from tests and documentation. This structure ensures reliable packaging, easy scalability, and professional dependency management.
-
-
 
 ```
 📦 Python-Toolkit
